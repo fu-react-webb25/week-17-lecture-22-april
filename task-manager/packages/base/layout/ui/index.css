@@ -1,0 +1,44 @@
+.app {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+
+    .page {
+        flex: 1;
+        background-color: var(--color-bg);
+        padding: 2rem;
+
+        .page__section {
+            background-color: white;
+            border-radius: 25px;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: .75rem;
+
+            .page__title {
+                font-size: 1.75rem;
+            }
+
+            .page__subtitle {
+                font-weight: 400;
+                font-size: 1.25rem;
+            }
+
+            .page__list {
+                width: 100%;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+                list-style-type: none;
+                gap: .5rem;
+            }
+
+            .page__card-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 2rem;
+            }
+        }
+    }
+}
